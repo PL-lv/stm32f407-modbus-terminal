@@ -18,6 +18,7 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "usart.h"
 #include "gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
@@ -43,6 +44,9 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
+
+uint8_t rx_data;
+volatile uint8_t rx_flag = 0;
 
 /* USER CODE END PV */
 
@@ -86,7 +90,14 @@ int main(void)
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
+  MX_USART3_UART_Init();
   /* USER CODE BEGIN 2 */
+  uint8_t tx_data[] = "Hello STM32F407!\r\n";
+//  uint8_t rx_data; // 接收变量
+	HAL_UART_Receive_IT(&huart3, &rx_data, 1);
+
+	uint32_t led_tick = HAL_GetTick();
+
 
   /* USER CODE END 2 */
 
@@ -94,16 +105,31 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
+	  
     /* USER CODE END WHILE */
-	HAL_GPIO_WritePin(GPIOB, GPIO_PIN_2, GPIO_PIN_SET);
-    HAL_Delay(3000);
-
-    HAL_GPIO_WritePin(GPIOB, GPIO_PIN_2, GPIO_PIN_RESET);
-    HAL_Delay(1000);
-	
 
     /* USER CODE BEGIN 3 */
-  }
+		  // LED 非阻塞闪烁
+		if (HAL_GetTick() - led_tick >= 500)
+		{
+			led_tick = HAL_GetTick();
+
+			HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
+		}
+
+		// 处理串口接收到的数据
+		if (rx_flag == 1)
+		{
+			rx_flag = 0;
+
+			HAL_UART_Transmit(&huart3, &rx_data, 1, 100);
+
+			// 重新开启下一次中断接收
+			HAL_UART_Receive_IT(&huart3, &rx_data, 1);
+		}
+		  
+		  
+	  }
   /* USER CODE END 3 */
 }
 
@@ -149,6 +175,15 @@ void SystemClock_Config(void)
 }
 
 /* USER CODE BEGIN 4 */
+
+// 当 USART3 成功接收完我们指定的一个字节时，HAL 库就会调用这个回调函数。
+void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
+{
+    if (huart->Instance == USART3)
+    {
+        rx_flag = 1;
+    }
+}
 
 /* USER CODE END 4 */
 
