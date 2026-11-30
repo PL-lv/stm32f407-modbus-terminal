@@ -1,0 +1,5 @@
+# Keil MDK build output and local IDE settings
+/MDK-ARM/F407_LED_TEST/
+/MDK-ARM/*.uvguix.*
+/MDK-ARM/*.uvoptx
+/MDK-ARM/*.lst
