@@ -1,0 +1,3 @@
+D:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer/ring_buffer.c:3:9:RingBuffer_Init	24	static
+D:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer/ring_buffer.c:20:9:RingBuffer_Write	24	static
+D:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer/ring_buffer.c:39:9:RingBuffer_Read	16	static

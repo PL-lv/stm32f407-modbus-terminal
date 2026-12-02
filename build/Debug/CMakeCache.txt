@@ -229,8 +229,8 @@ CMAKE_STRIP:FILEPATH=C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-fo
 //Path to a program.
 CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 
-//The CMake toolchain file
-CMAKE_TOOLCHAIN_FILE:FILEPATH=D:/GithubHouse/stm32f407-modbus-terminal/cmake/gcc-arm-none-eabi.cmake
+//No help, variable specified on the command line.
+CMAKE_TOOLCHAIN_FILE:UNINITIALIZED=D:/GithubHouse/stm32f407-modbus-terminal/cmake/gcc-arm-none-eabi.cmake
 
 //If this value is on, makefiles will be generated without the
 // .SILENT directive, and all commands will be echoed to the console

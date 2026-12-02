@@ -189,7 +189,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .debug_line    0x00000000      0x757 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
- .debug_str     0x00000000    0xbce48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+ .debug_str     0x00000000    0xbce17 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .ARM.attributes
                 0x00000000       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
@@ -276,7 +276,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
  .debug_line    0x00000000      0x75a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
- .debug_str     0x00000000    0xbce4b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
+ .debug_str     0x00000000    0xbce1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
  .ARM.attributes
                 0x00000000       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
@@ -332,8 +332,6 @@ Discarded input sections
                 0x00000000       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_MspDeInit
                 0x00000000       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
- .text.HAL_UART_Transmit
-                0x00000000      0x116 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_Receive
                 0x00000000      0x12e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_Transmit_IT
@@ -354,12 +352,12 @@ Discarded input sections
                 0x00000000      0x1a8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UARTEx_ReceiveToIdle_IT
                 0x00000000       0xba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+ .text.HAL_UARTEx_GetRxEventType
+                0x00000000       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_Abort
                 0x00000000      0x1d6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_AbortTransmit
                 0x00000000       0xd0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
- .text.HAL_UART_AbortReceive
-                0x00000000      0x146 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_Abort_IT
                 0x00000000      0x228 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_AbortTransmit_IT
@@ -367,6 +365,8 @@ Discarded input sections
  .text.HAL_UART_AbortReceive_IT
                 0x00000000      0x164 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_TxHalfCpltCallback
+                0x00000000       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+ .text.HAL_UART_ErrorCallback
                 0x00000000       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_AbortCpltCallback
                 0x00000000       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
@@ -388,14 +388,10 @@ Discarded input sections
                 0x00000000       0x66 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_UART_GetState
                 0x00000000       0x3a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
- .text.HAL_UART_GetError
-                0x00000000       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_DMATransmitCplt
                 0x00000000       0x9a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_DMATxHalfCplt
                 0x00000000       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
- .text.UART_WaitOnFlagUntilTimeout
-                0x00000000       0xb2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_Start_Receive_IT
                 0x00000000       0x72 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_DMATxAbortCallback
@@ -633,7 +629,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
  .debug_line    0x00000000      0xac2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
- .debug_str     0x00000000    0xbd15f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
+ .debug_str     0x00000000    0xbd12e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
  .debug_frame   0x00000000       0xf0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj
  .ARM.attributes
@@ -758,7 +754,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj
  .debug_line    0x00000000      0xaf9 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj
- .debug_str     0x00000000    0xbd1fd cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj
+ .debug_str     0x00000000    0xbd1cc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj
  .debug_frame   0x00000000      0x274 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj
  .ARM.attributes
@@ -880,7 +876,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj
  .debug_line    0x00000000      0xb0a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj
- .debug_str     0x00000000    0xbd24d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj
+ .debug_str     0x00000000    0xbd21c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj
  .debug_frame   0x00000000      0x250 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj
  .ARM.attributes
@@ -968,7 +964,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj
  .debug_line    0x00000000      0x761 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj
- .debug_str     0x00000000    0xbce52 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj
+ .debug_str     0x00000000    0xbce21 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj
  .ARM.attributes
                 0x00000000       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj
@@ -1152,7 +1148,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj
  .debug_line    0x00000000     0x134c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj
- .debug_str     0x00000000    0xbd1e1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj
+ .debug_str     0x00000000    0xbd1b0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj
  .debug_frame   0x00000000       0xac cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj
  .ARM.attributes
@@ -1209,8 +1205,6 @@ Discarded input sections
                 0x00000000       0xda cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.HAL_DMA_GetState
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .text.HAL_DMA_GetError
-                0x00000000       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_macro   0x00000000      0xaea cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_macro   0x00000000      0x295 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_macro   0x00000000       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
@@ -1367,7 +1361,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
  .debug_line    0x00000000      0x961 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
- .debug_str     0x00000000    0xbd243 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
+ .debug_str     0x00000000    0xbd212 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
  .debug_frame   0x00000000      0x264 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
  .ARM.attributes
@@ -1469,7 +1463,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj
  .debug_line    0x00000000      0x86c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj
- .debug_str     0x00000000    0xbd10c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj
+ .debug_str     0x00000000    0xbd0db cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj
  .debug_frame   0x00000000       0xdc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj
  .ARM.attributes
@@ -1827,7 +1821,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj
  .debug_line    0x00000000      0xa5b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj
- .debug_str     0x00000000    0xbd079 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj
+ .debug_str     0x00000000    0xbd048 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj
  .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj
  .debug_frame   0x00000000      0x174 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj
  .ARM.attributes
@@ -2363,7 +2357,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x6a CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj
  .debug_macro   0x00000000      0x1d0 CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj
  .debug_line    0x00000000      0x3d6 CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj
- .debug_str     0x00000000     0x7215 CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj
+ .debug_str     0x00000000     0x71e4 CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj
  .comment       0x00000000       0x44 CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj
  .debug_frame   0x00000000       0x34 CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj
  .ARM.attributes
@@ -2494,7 +2488,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x16 CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj
  .debug_macro   0x00000000       0xce CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj
  .debug_line    0x00000000      0x6fa CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj
- .debug_str     0x00000000     0x951b CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj
+ .debug_str     0x00000000     0x94ea CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj
  .comment       0x00000000       0x44 CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj
  .debug_frame   0x00000000      0x2ac CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj
  .ARM.attributes
@@ -2502,6 +2496,101 @@ Discarded input sections
  .text          0x00000000       0x14 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
  .data          0x00000000        0x0 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
  .bss           0x00000000        0x0 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .text          0x00000000        0x0 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .data          0x00000000        0x0 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_macro   0x00000000      0xaea CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_macro   0x00000000       0x8e CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_macro   0x00000000       0x6d CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_macro   0x00000000      0x103 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_macro   0x00000000       0x6a CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_macro   0x00000000      0x1d0 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .text          0x00000000        0x0 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .data          0x00000000        0x0 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0xaea CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x295 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x2e CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x2f CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x8e CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x6d CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x103 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x6a CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x1d0 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0xfb CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000     0x1011 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x11f CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000    0x15ea5 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x6d CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000     0x3693 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x190 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x5c CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x980 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x9e9 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x115 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x13e CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0xa5 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x174 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x287 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x5f CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x236 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x12c CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x21e CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x2e CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x127 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x7e CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000       0x89 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x2aa CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x00000000      0x12d CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .data          0x00000000        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
  .bss           0x00000000        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
  .text          0x00000000        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
@@ -2954,6 +3043,8 @@ LOAD CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
 LOAD CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj
 LOAD CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj
 LOAD CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+LOAD CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+LOAD CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
 LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
 START GROUP
 LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a
@@ -2978,7 +3069,7 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
                 0x08000000                g_pfnVectors
                 0x08000188                        . = ALIGN (0x4)
 
-.text           0x08000188     0x336c
+.text           0x08000188     0x3ac8
                 0x08000188                        . = ALIGN (0x4)
  *(.text)
  .text          0x08000188       0x30 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
@@ -3001,387 +3092,420 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
  .text.HAL_UART_Init
                 0x08000268       0xa0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
                 0x08000268                HAL_UART_Init
+ .text.HAL_UART_Transmit
+                0x08000308      0x116 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000308                HAL_UART_Transmit
  .text.HAL_UARTEx_ReceiveToIdle_DMA
-                0x08000308       0xb2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
-                0x08000308                HAL_UARTEx_ReceiveToIdle_DMA
- .text.HAL_UARTEx_GetRxEventType
-                0x080003ba       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
-                0x080003ba                HAL_UARTEx_GetRxEventType
+                0x0800041e       0xb2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x0800041e                HAL_UARTEx_ReceiveToIdle_DMA
+ .text.HAL_UART_AbortReceive
+                0x080004d0      0x146 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x080004d0                HAL_UART_AbortReceive
+ *fill*         0x08000616        0x2 
  .text.HAL_UART_IRQHandler
-                0x080003d0      0x550 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
-                0x080003d0                HAL_UART_IRQHandler
+                0x08000618      0x550 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000618                HAL_UART_IRQHandler
  .text.HAL_UART_TxCpltCallback
-                0x08000920       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
-                0x08000920                HAL_UART_TxCpltCallback
+                0x08000b68       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000b68                HAL_UART_TxCpltCallback
  .text.HAL_UART_RxCpltCallback
-                0x08000932       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
-                0x08000932                HAL_UART_RxCpltCallback
+                0x08000b7a       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000b7a                HAL_UART_RxCpltCallback
  .text.HAL_UART_RxHalfCpltCallback
-                0x08000944       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
-                0x08000944                HAL_UART_RxHalfCpltCallback
- .text.HAL_UART_ErrorCallback
-                0x08000956       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
-                0x08000956                HAL_UART_ErrorCallback
+                0x08000b8c       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000b8c                HAL_UART_RxHalfCpltCallback
+ .text.HAL_UART_GetError
+                0x08000b9e       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000b9e                HAL_UART_GetError
  .text.UART_DMAReceiveCplt
-                0x08000968      0x12c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000bb4      0x12c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_DMARxHalfCplt
-                0x08000a94       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000ce0       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_DMAError
-                0x08000ad0       0x8c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000d1c       0x8c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+ .text.UART_WaitOnFlagUntilTimeout
+                0x08000da8       0xb2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+ *fill*         0x08000e5a        0x2 
  .text.UART_Start_Receive_DMA
-                0x08000b5c      0x14c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
-                0x08000b5c                UART_Start_Receive_DMA
+                0x08000e5c      0x14c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000e5c                UART_Start_Receive_DMA
  .text.UART_EndTxTransfer
-                0x08000ca8       0x4e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000fa8       0x4e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_EndRxTransfer
-                0x08000cf6       0xc4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08000ff6       0xc4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_DMAAbortOnError
-                0x08000dba       0x22 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x080010ba       0x22 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_Transmit_IT
-                0x08000ddc       0x9e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x080010dc       0x9e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_EndTransmit_IT
-                0x08000e7a       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x0800117a       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.UART_Receive_IT
-                0x08000eaa      0x17c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
- *fill*         0x08001026        0x2 
+                0x080011aa      0x17c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+ *fill*         0x08001326        0x2 
  .text.UART_SetConfig
-                0x08001028      0x4e8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                0x08001328      0x4e8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .text.HAL_RCC_OscConfig
-                0x08001510      0x4f0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x08001510                HAL_RCC_OscConfig
+                0x08001810      0x4f0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08001810                HAL_RCC_OscConfig
  .text.HAL_RCC_ClockConfig
-                0x08001a00      0x1cc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x08001a00                HAL_RCC_ClockConfig
+                0x08001d00      0x1cc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08001d00                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x08001bcc      0x188 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x08001bcc                HAL_RCC_GetSysClockFreq
+                0x08001ecc      0x188 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08001ecc                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_GetHCLKFreq
-                0x08001d54       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x08001d54                HAL_RCC_GetHCLKFreq
+                0x08002054       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08002054                HAL_RCC_GetHCLKFreq
  .text.HAL_RCC_GetPCLK1Freq
-                0x08001d68       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x08001d68                HAL_RCC_GetPCLK1Freq
+                0x08002068       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08002068                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCC_GetPCLK2Freq
-                0x08001d90       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x08001d90                HAL_RCC_GetPCLK2Freq
+                0x08002090       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08002090                HAL_RCC_GetPCLK2Freq
  .text.HAL_GPIO_Init
-                0x08001db8      0x334 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                0x08001db8                HAL_GPIO_Init
+                0x080020b8      0x334 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                0x080020b8                HAL_GPIO_Init
  .text.HAL_GPIO_WritePin
-                0x080020ec       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                0x080020ec                HAL_GPIO_WritePin
+                0x080023ec       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                0x080023ec                HAL_GPIO_WritePin
  .text.HAL_GPIO_TogglePin
-                0x0800211c       0x32 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                0x0800211c                HAL_GPIO_TogglePin
- *fill*         0x0800214e        0x2 
+                0x0800241c       0x32 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                0x0800241c                HAL_GPIO_TogglePin
+ *fill*         0x0800244e        0x2 
  .text.HAL_DMA_Init
-                0x08002150      0x15c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x08002150                HAL_DMA_Init
+                0x08002450      0x15c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08002450                HAL_DMA_Init
  .text.HAL_DMA_Start_IT
-                0x080022ac       0xb0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x080022ac                HAL_DMA_Start_IT
+                0x080025ac       0xb0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x080025ac                HAL_DMA_Start_IT
  .text.HAL_DMA_Abort
-                0x0800235c       0xe0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x0800235c                HAL_DMA_Abort
+                0x0800265c       0xe0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x0800265c                HAL_DMA_Abort
  .text.HAL_DMA_Abort_IT
-                0x0800243c       0x42 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x0800243c                HAL_DMA_Abort_IT
- *fill*         0x0800247e        0x2 
+                0x0800273c       0x42 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x0800273c                HAL_DMA_Abort_IT
+ *fill*         0x0800277e        0x2 
  .text.HAL_DMA_IRQHandler
-                0x08002480      0x314 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x08002480                HAL_DMA_IRQHandler
+                0x08002780      0x314 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08002780                HAL_DMA_IRQHandler
+ .text.HAL_DMA_GetError
+                0x08002a94       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08002a94                HAL_DMA_GetError
  .text.DMA_SetConfig
-                0x08002794       0x5a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- *fill*         0x080027ee        0x2 
+                0x08002aaa       0x5a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.DMA_CalcBaseAndBitshift
-                0x080027f0       0x68 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08002b04       0x68 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.DMA_CheckFifoParam
-                0x08002858      0x10a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- *fill*         0x08002962        0x2 
+                0x08002b6c      0x10a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+ *fill*         0x08002c76        0x2 
  .text.__NVIC_SetPriorityGrouping
-                0x08002964       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08002c78       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_GetPriorityGrouping
-                0x080029ac       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08002cc0       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_EnableIRQ
-                0x080029c8       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08002cdc       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_SetPriority
-                0x08002a00       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08002d14       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.NVIC_EncodePriority
-                0x08002a54       0x6e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- *fill*         0x08002ac2        0x2 
+                0x08002d68       0x6e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ *fill*         0x08002dd6        0x2 
  .text.SysTick_Config
-                0x08002ac4       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08002dd8       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.HAL_NVIC_SetPriorityGrouping
-                0x08002b08       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x08002b08                HAL_NVIC_SetPriorityGrouping
+                0x08002e1c       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08002e1c                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x08002b1e       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x08002b1e                HAL_NVIC_SetPriority
+                0x08002e32       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08002e32                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x08002b56       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x08002b56                HAL_NVIC_EnableIRQ
+                0x08002e6a       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08002e6a                HAL_NVIC_EnableIRQ
  .text.HAL_SYSTICK_Config
-                0x08002b72       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x08002b72                HAL_SYSTICK_Config
- *fill*         0x08002b8a        0x2 
+                0x08002e86       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08002e86                HAL_SYSTICK_Config
+ *fill*         0x08002e9e        0x2 
  .text.HAL_Init
-                0x08002b8c       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x08002b8c                HAL_Init
+                0x08002ea0       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x08002ea0                HAL_Init
  .text.HAL_InitTick
-                0x08002bd0       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x08002bd0                HAL_InitTick
+                0x08002ee4       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x08002ee4                HAL_InitTick
  .text.HAL_IncTick
-                0x08002c30       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x08002c30                HAL_IncTick
+                0x08002f44       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x08002f44                HAL_IncTick
  .text.HAL_GetTick
-                0x08002c54       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x08002c54                HAL_GetTick
- .text.main     0x08002c68       0x60 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                0x08002c68                main
+                0x08002f68       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x08002f68                HAL_GetTick
+ .text.main     0x08002f7c       0x88 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+                0x08002f7c                main
  .text.SystemClock_Config
-                0x08002cc8       0xbc CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                0x08002cc8                SystemClock_Config
- .text.HAL_UARTEx_RxEventCallback
-                0x08002d84       0x78 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                0x08002d84                HAL_UARTEx_RxEventCallback
+                0x08003004       0xbc CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+                0x08003004                SystemClock_Config
  .text.Error_Handler
-                0x08002dfc        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                0x08002dfc                Error_Handler
+                0x080030c0        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+                0x080030c0                Error_Handler
  .text.MX_GPIO_Init
-                0x08002e08       0xa0 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
-                0x08002e08                MX_GPIO_Init
+                0x080030cc       0xa0 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
+                0x080030cc                MX_GPIO_Init
  .text.MX_DMA_Init
-                0x08002ea8       0x40 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
-                0x08002ea8                MX_DMA_Init
+                0x0800316c       0x40 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
+                0x0800316c                MX_DMA_Init
  .text.MX_USART3_UART_Init
-                0x08002ee8       0x54 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
-                0x08002ee8                MX_USART3_UART_Init
+                0x080031ac       0x54 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+                0x080031ac                MX_USART3_UART_Init
  .text.HAL_UART_MspInit
-                0x08002f3c      0x108 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
-                0x08002f3c                HAL_UART_MspInit
+                0x08003200      0x108 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+                0x08003200                HAL_UART_MspInit
  .text.NMI_Handler
-                0x08003044        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08003044                NMI_Handler
+                0x08003308        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003308                NMI_Handler
  .text.HardFault_Handler
-                0x0800304c        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x0800304c                HardFault_Handler
+                0x08003310        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003310                HardFault_Handler
  .text.MemManage_Handler
-                0x08003054        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08003054                MemManage_Handler
+                0x08003318        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003318                MemManage_Handler
  .text.BusFault_Handler
-                0x0800305c        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x0800305c                BusFault_Handler
+                0x08003320        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003320                BusFault_Handler
  .text.UsageFault_Handler
-                0x08003064        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08003064                UsageFault_Handler
+                0x08003328        0x8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003328                UsageFault_Handler
  .text.SVC_Handler
-                0x0800306c        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x0800306c                SVC_Handler
+                0x08003330        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003330                SVC_Handler
  .text.DebugMon_Handler
-                0x08003078        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08003078                DebugMon_Handler
+                0x0800333c        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800333c                DebugMon_Handler
  .text.PendSV_Handler
-                0x08003084        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08003084                PendSV_Handler
+                0x08003348        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003348                PendSV_Handler
  .text.SysTick_Handler
-                0x08003090        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08003090                SysTick_Handler
+                0x08003354        0xc CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003354                SysTick_Handler
  .text.DMA1_Stream1_IRQHandler
-                0x0800309c       0x14 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x0800309c                DMA1_Stream1_IRQHandler
+                0x08003360       0x14 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003360                DMA1_Stream1_IRQHandler
  .text.USART3_IRQHandler
-                0x080030b0       0x14 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                0x080030b0                USART3_IRQHandler
+                0x08003374       0x14 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08003374                USART3_IRQHandler
  .text.HAL_MspInit
-                0x080030c4       0x4c CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
-                0x080030c4                HAL_MspInit
+                0x08003388       0x4c CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x08003388                HAL_MspInit
  .text.Reset_Handler
-                0x08003110       0x50 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
-                0x08003110                Reset_Handler
+                0x080033d4       0x50 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+                0x080033d4                Reset_Handler
  .text.Default_Handler
-                0x08003160        0x2 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
-                0x08003160                RTC_Alarm_IRQHandler
-                0x08003160                HASH_RNG_IRQHandler
-                0x08003160                EXTI2_IRQHandler
-                0x08003160                TIM8_CC_IRQHandler
-                0x08003160                TIM1_CC_IRQHandler
-                0x08003160                DMA2_Stream5_IRQHandler
-                0x08003160                DMA1_Stream5_IRQHandler
-                0x08003160                PVD_IRQHandler
-                0x08003160                SDIO_IRQHandler
-                0x08003160                TAMP_STAMP_IRQHandler
-                0x08003160                CAN2_RX1_IRQHandler
-                0x08003160                EXTI3_IRQHandler
-                0x08003160                TIM8_TRG_COM_TIM14_IRQHandler
-                0x08003160                TIM1_UP_TIM10_IRQHandler
-                0x08003160                TIM8_UP_TIM13_IRQHandler
-                0x08003160                I2C3_ER_IRQHandler
-                0x08003160                EXTI0_IRQHandler
-                0x08003160                I2C2_EV_IRQHandler
-                0x08003160                DMA1_Stream2_IRQHandler
-                0x08003160                CAN1_RX0_IRQHandler
-                0x08003160                FPU_IRQHandler
-                0x08003160                OTG_HS_WKUP_IRQHandler
-                0x08003160                CAN2_SCE_IRQHandler
-                0x08003160                DMA2_Stream2_IRQHandler
-                0x08003160                SPI1_IRQHandler
-                0x08003160                TIM6_DAC_IRQHandler
-                0x08003160                TIM1_BRK_TIM9_IRQHandler
-                0x08003160                DCMI_IRQHandler
-                0x08003160                CAN2_RX0_IRQHandler
-                0x08003160                DMA2_Stream3_IRQHandler
-                0x08003160                USART6_IRQHandler
-                0x08003160                CAN1_RX1_IRQHandler
-                0x08003160                UART5_IRQHandler
-                0x08003160                DMA2_Stream0_IRQHandler
-                0x08003160                TIM4_IRQHandler
-                0x08003160                I2C1_EV_IRQHandler
-                0x08003160                DMA1_Stream6_IRQHandler
-                0x08003160                UART4_IRQHandler
-                0x08003160                TIM3_IRQHandler
-                0x08003160                RCC_IRQHandler
-                0x08003160                TIM8_BRK_TIM12_IRQHandler
-                0x08003160                Default_Handler
-                0x08003160                EXTI15_10_IRQHandler
-                0x08003160                ADC_IRQHandler
-                0x08003160                DMA1_Stream7_IRQHandler
-                0x08003160                TIM7_IRQHandler
-                0x08003160                CAN2_TX_IRQHandler
-                0x08003160                TIM5_IRQHandler
-                0x08003160                DMA2_Stream7_IRQHandler
-                0x08003160                I2C3_EV_IRQHandler
-                0x08003160                EXTI9_5_IRQHandler
-                0x08003160                RTC_WKUP_IRQHandler
-                0x08003160                ETH_WKUP_IRQHandler
-                0x08003160                SPI2_IRQHandler
-                0x08003160                OTG_HS_EP1_IN_IRQHandler
-                0x08003160                DMA1_Stream0_IRQHandler
-                0x08003160                CAN1_TX_IRQHandler
-                0x08003160                EXTI4_IRQHandler
-                0x08003160                FSMC_IRQHandler
-                0x08003160                ETH_IRQHandler
-                0x08003160                OTG_HS_EP1_OUT_IRQHandler
-                0x08003160                WWDG_IRQHandler
-                0x08003160                TIM2_IRQHandler
-                0x08003160                OTG_FS_WKUP_IRQHandler
-                0x08003160                TIM1_TRG_COM_TIM11_IRQHandler
-                0x08003160                OTG_HS_IRQHandler
-                0x08003160                EXTI1_IRQHandler
-                0x08003160                USART2_IRQHandler
-                0x08003160                I2C2_ER_IRQHandler
-                0x08003160                DMA2_Stream1_IRQHandler
-                0x08003160                CAN1_SCE_IRQHandler
-                0x08003160                FLASH_IRQHandler
-                0x08003160                DMA2_Stream4_IRQHandler
-                0x08003160                USART1_IRQHandler
-                0x08003160                OTG_FS_IRQHandler
-                0x08003160                SPI3_IRQHandler
-                0x08003160                DMA1_Stream4_IRQHandler
-                0x08003160                I2C1_ER_IRQHandler
-                0x08003160                DMA2_Stream6_IRQHandler
-                0x08003160                DMA1_Stream3_IRQHandler
- *fill*         0x08003162        0x2 
+                0x08003424        0x2 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+                0x08003424                RTC_Alarm_IRQHandler
+                0x08003424                HASH_RNG_IRQHandler
+                0x08003424                EXTI2_IRQHandler
+                0x08003424                TIM8_CC_IRQHandler
+                0x08003424                TIM1_CC_IRQHandler
+                0x08003424                DMA2_Stream5_IRQHandler
+                0x08003424                DMA1_Stream5_IRQHandler
+                0x08003424                PVD_IRQHandler
+                0x08003424                SDIO_IRQHandler
+                0x08003424                TAMP_STAMP_IRQHandler
+                0x08003424                CAN2_RX1_IRQHandler
+                0x08003424                EXTI3_IRQHandler
+                0x08003424                TIM8_TRG_COM_TIM14_IRQHandler
+                0x08003424                TIM1_UP_TIM10_IRQHandler
+                0x08003424                TIM8_UP_TIM13_IRQHandler
+                0x08003424                I2C3_ER_IRQHandler
+                0x08003424                EXTI0_IRQHandler
+                0x08003424                I2C2_EV_IRQHandler
+                0x08003424                DMA1_Stream2_IRQHandler
+                0x08003424                CAN1_RX0_IRQHandler
+                0x08003424                FPU_IRQHandler
+                0x08003424                OTG_HS_WKUP_IRQHandler
+                0x08003424                CAN2_SCE_IRQHandler
+                0x08003424                DMA2_Stream2_IRQHandler
+                0x08003424                SPI1_IRQHandler
+                0x08003424                TIM6_DAC_IRQHandler
+                0x08003424                TIM1_BRK_TIM9_IRQHandler
+                0x08003424                DCMI_IRQHandler
+                0x08003424                CAN2_RX0_IRQHandler
+                0x08003424                DMA2_Stream3_IRQHandler
+                0x08003424                USART6_IRQHandler
+                0x08003424                CAN1_RX1_IRQHandler
+                0x08003424                UART5_IRQHandler
+                0x08003424                DMA2_Stream0_IRQHandler
+                0x08003424                TIM4_IRQHandler
+                0x08003424                I2C1_EV_IRQHandler
+                0x08003424                DMA1_Stream6_IRQHandler
+                0x08003424                UART4_IRQHandler
+                0x08003424                TIM3_IRQHandler
+                0x08003424                RCC_IRQHandler
+                0x08003424                TIM8_BRK_TIM12_IRQHandler
+                0x08003424                Default_Handler
+                0x08003424                EXTI15_10_IRQHandler
+                0x08003424                ADC_IRQHandler
+                0x08003424                DMA1_Stream7_IRQHandler
+                0x08003424                TIM7_IRQHandler
+                0x08003424                CAN2_TX_IRQHandler
+                0x08003424                TIM5_IRQHandler
+                0x08003424                DMA2_Stream7_IRQHandler
+                0x08003424                I2C3_EV_IRQHandler
+                0x08003424                EXTI9_5_IRQHandler
+                0x08003424                RTC_WKUP_IRQHandler
+                0x08003424                ETH_WKUP_IRQHandler
+                0x08003424                SPI2_IRQHandler
+                0x08003424                OTG_HS_EP1_IN_IRQHandler
+                0x08003424                DMA1_Stream0_IRQHandler
+                0x08003424                CAN1_TX_IRQHandler
+                0x08003424                EXTI4_IRQHandler
+                0x08003424                FSMC_IRQHandler
+                0x08003424                ETH_IRQHandler
+                0x08003424                OTG_HS_EP1_OUT_IRQHandler
+                0x08003424                WWDG_IRQHandler
+                0x08003424                TIM2_IRQHandler
+                0x08003424                OTG_FS_WKUP_IRQHandler
+                0x08003424                TIM1_TRG_COM_TIM11_IRQHandler
+                0x08003424                OTG_HS_IRQHandler
+                0x08003424                EXTI1_IRQHandler
+                0x08003424                USART2_IRQHandler
+                0x08003424                I2C2_ER_IRQHandler
+                0x08003424                DMA2_Stream1_IRQHandler
+                0x08003424                CAN1_SCE_IRQHandler
+                0x08003424                FLASH_IRQHandler
+                0x08003424                DMA2_Stream4_IRQHandler
+                0x08003424                USART1_IRQHandler
+                0x08003424                OTG_FS_IRQHandler
+                0x08003424                SPI3_IRQHandler
+                0x08003424                DMA1_Stream4_IRQHandler
+                0x08003424                I2C1_ER_IRQHandler
+                0x08003424                DMA2_Stream6_IRQHandler
+                0x08003424                DMA1_Stream3_IRQHandler
+ .text.RingBuffer_Init
+                0x08003426       0x48 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+                0x08003426                RingBuffer_Init
+ .text.RingBuffer_Write
+                0x0800346e       0x56 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+                0x0800346e                RingBuffer_Write
+ .text.RingBuffer_Read
+                0x080034c4       0x5a CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+                0x080034c4                RingBuffer_Read
+ *fill*         0x0800351e        0x2 
+ .text.BSP_UART_Start
+                0x08003520       0x64 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                0x08003520                BSP_UART_Start
+ .text.BSP_UART_Read
+                0x08003584       0x54 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                0x08003584                BSP_UART_Read
+ .text.BSP_UART_Write
+                0x080035d8       0x38 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                0x080035d8                BSP_UART_Write
+ .text.HAL_UARTEx_RxEventCallback
+                0x08003610       0xb0 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                0x08003610                HAL_UARTEx_RxEventCallback
+ .text.HAL_UART_ErrorCallback
+                0x080036c0       0xc4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                0x080036c0                HAL_UART_ErrorCallback
+ .text.BSP_UART_Process
+                0x08003784      0x13c CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                0x08003784                BSP_UART_Process
  .text.__udivmoddi4
-                0x08003164      0x320 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x08003164                __udivmoddi4
- .text.memset   0x08003484       0x10 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
-                0x08003484                memset
+                0x080038c0      0x320 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x080038c0                __udivmoddi4
+ .text.memset   0x08003be0       0x10 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x08003be0                memset
  .text.__libc_init_array
-                0x08003494       0x48 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
-                0x08003494                __libc_init_array
+                0x08003bf0       0x48 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x08003bf0                __libc_init_array
  *(.glue_7)
- .glue_7        0x080034dc        0x0 linker stubs
+ .glue_7        0x08003c38        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x080034dc        0x0 linker stubs
+ .glue_7t       0x08003c38        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x080034dc        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x08003c38        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x080034dc        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x080034dc                _init
- .init          0x080034e0        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x08003c38        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08003c38                _init
+ .init          0x08003c3c        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x080034e8        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x080034e8                _fini
- .fini          0x080034ec        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x080034f4                        . = ALIGN (0x4)
-                0x080034f4                        _etext = .
+ .fini          0x08003c44        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08003c44                _fini
+ .fini          0x08003c48        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x08003c50                        . = ALIGN (0x4)
+                0x08003c50                        _etext = .
 
-.vfp11_veneer   0x080034f4        0x0
- .vfp11_veneer  0x080034f4        0x0 linker stubs
+.vfp11_veneer   0x08003c50        0x0
+ .vfp11_veneer  0x08003c50        0x0 linker stubs
 
-.v4_bx          0x080034f4        0x0
- .v4_bx         0x080034f4        0x0 linker stubs
+.v4_bx          0x08003c50        0x0
+ .v4_bx         0x08003c50        0x0 linker stubs
 
-.iplt           0x080034f4        0x0
- .iplt          0x080034f4        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x08003c50        0x0
+ .iplt          0x08003c50        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x080034f4       0x20
-                0x080034f4                        . = ALIGN (0x4)
+.rodata         0x08003c50       0x20
+                0x08003c50                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.AHBPrescTable
-                0x080034f4       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
-                0x080034f4                AHBPrescTable
+                0x08003c50       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                0x08003c50                AHBPrescTable
  .rodata.APBPrescTable
-                0x08003504        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
-                0x08003504                APBPrescTable
+                0x08003c60        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                0x08003c60                APBPrescTable
  .rodata.flagBitshiftOffset.0
-                0x0800350c        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x08003514                        . = ALIGN (0x4)
+                0x08003c68        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08003c70                        . = ALIGN (0x4)
 
-.ARM.extab      0x08003514        0x0
-                0x08003514                        . = ALIGN (0x4)
+.ARM.extab      0x08003c70        0x0
+                0x08003c70                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08003514                        . = ALIGN (0x4)
+                0x08003c70                        . = ALIGN (0x4)
 
-.ARM            0x08003514        0x8
-                0x08003514                        . = ALIGN (0x4)
-                0x08003514                        __exidx_start = .
+.ARM            0x08003c70        0x8
+                0x08003c70                        . = ALIGN (0x4)
+                0x08003c70                        __exidx_start = .
  *(.ARM.exidx*)
  .ARM.exidx.text.__udivmoddi4
-                0x08003514        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x0800351c                        __exidx_end = .
-                0x0800351c                        . = ALIGN (0x4)
+                0x08003c70        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x08003c78                        __exidx_end = .
+                0x08003c78                        . = ALIGN (0x4)
 
-.preinit_array  0x0800351c        0x0
-                0x0800351c                        . = ALIGN (0x4)
-                0x0800351c                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x08003c78        0x0
+                0x08003c78                        . = ALIGN (0x4)
+                0x08003c78                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x0800351c                        PROVIDE (__preinit_array_end = .)
-                0x0800351c                        . = ALIGN (0x4)
+                0x08003c78                        PROVIDE (__preinit_array_end = .)
+                0x08003c78                        . = ALIGN (0x4)
 
-.init_array     0x0800351c        0x4
-                0x0800351c                        . = ALIGN (0x4)
-                0x0800351c                        PROVIDE (__init_array_start = .)
+.init_array     0x08003c78        0x4
+                0x08003c78                        . = ALIGN (0x4)
+                0x08003c78                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x0800351c        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x08003520                        PROVIDE (__init_array_end = .)
-                0x08003520                        . = ALIGN (0x4)
+ .init_array    0x08003c78        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x08003c7c                        PROVIDE (__init_array_end = .)
+                0x08003c7c                        . = ALIGN (0x4)
 
-.fini_array     0x08003520        0x4
-                0x08003520                        . = ALIGN (0x4)
+.fini_array     0x08003c7c        0x4
+                0x08003c7c                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08003520        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x08003c7c        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08003524                        . = ALIGN (0x4)
-                0x08003524                        _siccmram = LOADADDR (.ccmram)
+                0x08003c80                        . = ALIGN (0x4)
+                0x08003c80                        _siccmram = LOADADDR (.ccmram)
 
-.rel.dyn        0x08003524        0x0
- .rel.iplt      0x08003524        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x08003c80        0x0
+ .rel.iplt      0x08003c80        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.ccmram         0x10000000        0x0 load address 0x08003524
+.ccmram         0x10000000        0x0 load address 0x08003c80
                 0x10000000                        . = ALIGN (0x4)
                 0x10000000                        _sccmram = .
  *(.ccmram)
  *(.ccmram*)
                 0x10000000                        . = ALIGN (0x4)
                 0x10000000                        _eccmram = .
-                0x08003524                        _sidata = LOADADDR (.data)
+                0x08003c80                        _sidata = LOADADDR (.data)
 
-.data           0x20000000        0xc load address 0x08003524
+.data           0x20000000        0xc load address 0x08003c80
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -3401,16 +3525,16 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
  *fill*         0x20000009        0x3 
 
 .tm_clone_table
-                0x2000000c        0x0 load address 0x08003530
+                0x2000000c        0x0 load address 0x08003c8c
  .tm_clone_table
                 0x2000000c        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  .tm_clone_table
                 0x2000000c        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
 
-.igot.plt       0x2000000c        0x0 load address 0x08003530
+.igot.plt       0x2000000c        0x0 load address 0x08003c8c
  .igot.plt      0x2000000c        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.tdata          0x2000000c        0x0 load address 0x08003530
+.tdata          0x2000000c        0x0 load address 0x08003c8c
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x2000000c                        . = ALIGN (0x4)
                 0x2000000c                        _edata = .
@@ -3427,7 +3551,7 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x2000000c        0x0 load address 0x08003530
+.tbss           0x2000000c        0x0 load address 0x08003c8c
                 0x2000000c                        _sbss = .
                 0x2000000c                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -3444,7 +3568,7 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x2000000c      0x158 load address 0x08003530
+.bss            0x2000000c      0x39c load address 0x08003c8c
  *(.bss)
  *(.bss*)
  .bss.completed.1
@@ -3453,44 +3577,73 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
  .bss.object.0  0x20000010       0x18 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  .bss.uwTick    0x20000028        0x4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
                 0x20000028                uwTick
- .bss.rx_buffer
-                0x2000002c       0x80 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                0x2000002c                rx_buffer
- .bss.rx_pos    0x200000ac        0x2 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                0x200000ac                rx_pos
- *fill*         0x200000ae        0x2 
- .bss.ht_count  0x200000b0        0x4 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                0x200000b0                ht_count
- .bss.tc_count  0x200000b4        0x4 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                0x200000b4                tc_count
- .bss.idle_count
-                0x200000b8        0x4 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                0x200000b8                idle_count
- .bss.huart3    0x200000bc       0x48 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
-                0x200000bc                huart3
+ .bss.test_rx_pause
+                0x2000002c        0x1 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+                0x2000002c                test_rx_pause
+ *fill*         0x2000002d        0x3 
+ .bss.huart3    0x20000030       0x48 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+                0x20000030                huart3
  .bss.hdma_usart3_rx
-                0x20000104       0x60 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
-                0x20000104                hdma_usart3_rx
+                0x20000078       0x60 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+                0x20000078                hdma_usart3_rx
+ .bss.rx_buffer
+                0x200000d8       0x80 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.old_pos   0x20000158        0x2 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ *fill*         0x2000015a        0x2 
+ .bss.ring_buffer
+                0x2000015c      0x200 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.uart3_ring
+                0x2000035c        0xc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.rx_total  0x20000368        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.read_total
+                0x2000036c        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.rx_drop_count
+                0x20000370        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.uart_error_count
+                0x20000374        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.uart_last_error
+                0x20000378        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.ore_count
+                0x2000037c        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.fe_count  0x20000380        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.ne_count  0x20000384        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.pe_count  0x20000388        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.dma_error_count
+                0x2000038c        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.recovery_count
+                0x20000390        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.recovery_fail_count
+                0x20000394        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.recovery_discard_count
+                0x20000398        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.recovery_pending
+                0x2000039c        0x1 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.test_force_ore
+                0x2000039d        0x1 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ *fill*         0x2000039e        0x2 
+ .bss.test_dma_abort_status
+                0x200003a0        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .bss.last_retry_tick.0
+                0x200003a4        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  *(COMMON)
-                0x20000164                        . = ALIGN (0x4)
-                0x20000164                        _ebss = .
-                0x20000164                        __bss_end__ = _ebss
+                0x200003a8                        . = ALIGN (0x4)
+                0x200003a8                        _ebss = .
+                0x200003a8                        __bss_end__ = _ebss
                 [!provide]                        PROVIDE (__bss_end = .)
                 [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
                 [!provide]                        PROVIDE (__bss_start = __tbss_start)
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x20000164      0x604 load address 0x08003530
-                0x20000168                        . = ALIGN (0x8)
- *fill*         0x20000164        0x4 
+                0x200003a8      0x600 load address 0x08003c8c
+                0x200003a8                        . = ALIGN (0x8)
                 [!provide]                        PROVIDE (end = .)
-                0x20000168                        PROVIDE (_end = .)
-                0x20000368                        . = (. + _Min_Heap_Size)
- *fill*         0x20000168      0x200 
-                0x20000768                        . = (. + _Min_Stack_Size)
- *fill*         0x20000368      0x400 
-                0x20000768                        . = ALIGN (0x8)
+                0x200003a8                        PROVIDE (_end = .)
+                0x200005a8                        . = (. + _Min_Heap_Size)
+ *fill*         0x200003a8      0x200 
+                0x200009a8                        . = (. + _Min_Stack_Size)
+ *fill*         0x200005a8      0x400 
+                0x200009a8                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a:*(*)
@@ -3534,19 +3687,23 @@ LOAD linker stubs
  .ARM.attributes
                 0x000002fa       0x21 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
  .ARM.attributes
-                0x0000031b       0x22 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+                0x0000031b       0x34 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
  .ARM.attributes
-                0x0000033d       0x34 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x0000034f       0x34 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .ARM.attributes
-                0x00000371       0x22 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+                0x00000383       0x22 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
  .ARM.attributes
-                0x00000393       0x34 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x000003a5       0x34 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
  .ARM.attributes
-                0x000003c7       0x34 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x000003d9       0x22 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
  .ARM.attributes
-                0x000003fb       0x34 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+                0x000003fb       0x34 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
  .ARM.attributes
-                0x0000042f       0x22 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0000042f       0x34 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x00000463       0x34 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .ARM.attributes
+                0x00000497       0x22 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
@@ -3575,12 +3732,16 @@ LOAD linker stubs
                                  0x44 (size before relaxing)
  .comment       0x00000043        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
                                  0x44 (size before relaxing)
+ .comment       0x00000043        0x0 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+                                 0x44 (size before relaxing)
+ .comment       0x00000043        0x0 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                                 0x44 (size before relaxing)
  .comment       0x00000043        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
                                  0x44 (size before relaxing)
  .comment       0x00000043        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
                                  0x44 (size before relaxing)
 
-.debug_info     0x00000000     0x8e36
+.debug_info     0x00000000     0x946b
  .debug_info    0x00000000      0x512 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_info    0x00000512     0x2f4f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .debug_info    0x00003461      0x8c3 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
@@ -3588,17 +3749,19 @@ LOAD linker stubs
  .debug_info    0x000043e7      0x8e7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_info    0x00004cce      0xd8c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_info    0x00005a5a      0x944 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_info    0x0000639e      0xb40 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
- .debug_info    0x00006ede      0x3ed CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
- .debug_info    0x000072cb      0x4ad CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
- .debug_info    0x00007778      0xbca CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
- .debug_info    0x00008342      0x666 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_info    0x000089a8      0x269 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_info    0x00008c11       0x30 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
- .debug_info    0x00008c41       0xe5 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_info    0x00008d26      0x110 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_info    0x0000639e      0x61a CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+ .debug_info    0x000069b8      0x3ed CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
+ .debug_info    0x00006da5      0x4ad CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
+ .debug_info    0x00007252      0xbca CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+ .debug_info    0x00007e1c      0x666 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_info    0x00008482      0x269 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_info    0x000086eb       0x30 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+ .debug_info    0x0000871b      0x1b7 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_info    0x000088d2      0x9a4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_info    0x00009276       0xe5 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_info    0x0000935b      0x110 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_abbrev   0x00000000     0x1b0c
+.debug_abbrev   0x00000000     0x1dd2
  .debug_abbrev  0x00000000      0x11a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_abbrev  0x0000011a      0x30e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .debug_abbrev  0x00000428      0x2b7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
@@ -3606,17 +3769,19 @@ LOAD linker stubs
  .debug_abbrev  0x000008b3      0x264 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_abbrev  0x00000b17      0x31d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_abbrev  0x00000e34      0x214 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_abbrev  0x00001048      0x253 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
- .debug_abbrev  0x0000129b      0x152 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
- .debug_abbrev  0x000013ed      0x10e CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
- .debug_abbrev  0x000014fb      0x22c CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
- .debug_abbrev  0x00001727      0x176 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_abbrev  0x0000189d       0xd8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_abbrev  0x00001975       0x24 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
- .debug_abbrev  0x00001999       0xa4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_abbrev  0x00001a3d       0xcf C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_abbrev  0x00001048      0x221 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+ .debug_abbrev  0x00001269      0x152 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
+ .debug_abbrev  0x000013bb      0x10e CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
+ .debug_abbrev  0x000014c9      0x22c CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+ .debug_abbrev  0x000016f5      0x176 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_abbrev  0x0000186b       0xd8 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_abbrev  0x00001943       0x24 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+ .debug_abbrev  0x00001967       0xdc CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_abbrev  0x00001a43      0x21c CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_abbrev  0x00001c5f       0xa4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_abbrev  0x00001d03       0xcf C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_aranges  0x00000000      0x760
+.debug_aranges  0x00000000      0x7d0
  .debug_aranges
                 0x00000000       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_aranges
@@ -3632,26 +3797,30 @@ LOAD linker stubs
  .debug_aranges
                 0x000004d0       0xf0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_aranges
-                0x000005c0       0x38 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+                0x000005c0       0x30 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
  .debug_aranges
-                0x000005f8       0x20 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
+                0x000005f0       0x20 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
  .debug_aranges
-                0x00000618       0x20 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
+                0x00000610       0x20 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
  .debug_aranges
-                0x00000638       0x30 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+                0x00000630       0x30 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
  .debug_aranges
-                0x00000668       0x70 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x00000660       0x70 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
  .debug_aranges
-                0x000006d8       0x20 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x000006d0       0x20 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_aranges
-                0x000006f8       0x28 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+                0x000006f0       0x28 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
  .debug_aranges
-                0x00000720       0x20 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x00000718       0x30 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
  .debug_aranges
-                0x00000740       0x20 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x00000748       0x48 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_aranges
+                0x00000790       0x20 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_aranges
+                0x000007b0       0x20 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
 .debug_rnglists
-                0x00000000      0x587
+                0x00000000      0x5d5
  .debug_rnglists
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_rnglists
@@ -3667,25 +3836,29 @@ LOAD linker stubs
  .debug_rnglists
                 0x000003ca       0xaf cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_rnglists
-                0x00000479       0x26 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+                0x00000479       0x21 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
  .debug_rnglists
-                0x0000049f       0x14 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
+                0x0000049a       0x14 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
  .debug_rnglists
-                0x000004b3       0x13 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
+                0x000004ae       0x13 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
  .debug_rnglists
-                0x000004c6       0x20 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+                0x000004c1       0x20 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
  .debug_rnglists
-                0x000004e6       0x4f CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                0x000004e1       0x4f CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
  .debug_rnglists
-                0x00000535       0x13 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x00000530       0x13 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_rnglists
-                0x00000548       0x19 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+                0x00000543       0x19 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
  .debug_rnglists
-                0x00000561       0x13 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x0000055c       0x1f CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
  .debug_rnglists
-                0x00000574       0x13 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x0000057b       0x34 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_rnglists
+                0x000005af       0x13 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_rnglists
+                0x000005c2       0x13 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_macro    0x00000000    0x1fa5b
+.debug_macro    0x00000000    0x1fcd9
  .debug_macro   0x00000000      0x1ba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_macro   0x000001ba      0xaea cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_macro   0x00000ca4       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
@@ -3730,15 +3903,18 @@ LOAD linker stubs
  .debug_macro   0x0001e9b1      0x1c0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_macro   0x0001eb71      0x1ba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_macro   0x0001ed2b      0x21a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_macro   0x0001ef45      0x1f1 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
- .debug_macro   0x0001f136       0x10 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
- .debug_macro   0x0001f146      0x1d3 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
- .debug_macro   0x0001f319      0x1d3 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
- .debug_macro   0x0001f4ec      0x1d3 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
- .debug_macro   0x0001f6bf      0x1d3 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_macro   0x0001f892      0x1c9 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_macro   0x0001ef45      0x1ff CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001f144       0x10 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001f154      0x1d3 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
+ .debug_macro   0x0001f327      0x1d3 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
+ .debug_macro   0x0001f4fa      0x1d3 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+ .debug_macro   0x0001f6cd      0x1d3 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_macro   0x0001f8a0      0x1c9 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_macro   0x0001fa69       0x6d CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_macro   0x0001fad6      0x1ed CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_macro   0x0001fcc3       0x16 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
 
-.debug_line     0x00000000     0xa10f
+.debug_line     0x00000000     0xaeec
  .debug_line    0x00000000      0x7d7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_line    0x000007d7     0x259b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .debug_line    0x00002d72      0xe60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
@@ -3746,51 +3922,57 @@ LOAD linker stubs
  .debug_line    0x0000477e      0xfd0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_line    0x0000574e      0xd35 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_line    0x00006483      0xa56 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_line    0x00006ed9      0x851 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
- .debug_line    0x0000772a      0x770 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
- .debug_line    0x00007e9a      0x75d CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
- .debug_line    0x000085f7      0x7fd CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
- .debug_line    0x00008df4      0x840 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_line    0x00009634      0x761 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_line    0x00009d95       0x7a CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
- .debug_line    0x00009e0f      0x18f C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_line    0x00009f9e      0x171 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_line    0x00006ed9      0x8c3 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+ .debug_line    0x0000779c      0x770 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
+ .debug_line    0x00007f0c      0x75d CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
+ .debug_line    0x00008669      0x7fd CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+ .debug_line    0x00008e66      0x840 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_line    0x000096a6      0x761 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_line    0x00009e07       0x7a CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+ .debug_line    0x00009e81      0x3da CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_line    0x0000a25b      0x991 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_line    0x0000abec      0x18f C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_line    0x0000ad7b      0x171 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_str      0x00000000    0xbf5f6
- .debug_str     0x00000000    0xbf5f6 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
-                              0xbd00d (size before relaxing)
- .debug_str     0x000bf5f6        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
-                              0xbda22 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                              0xbd441 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                              0xbd188 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                              0xbd427 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                              0xbd90d (size before relaxing)
- .debug_str     0x000bf5f6        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                              0xbdb91 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
-                              0xbd6e0 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
-                              0xbd04f (size before relaxing)
- .debug_str     0x000bf5f6        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
-                              0xbd4a1 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
-                              0xbda6b (size before relaxing)
- .debug_str     0x000bf5f6        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
-                              0xbd3f4 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
-                              0xbcf84 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
+.debug_str      0x00000000    0xbf80f
+ .debug_str     0x00000000    0xbf80f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                              0xbcfdc (size before relaxing)
+ .debug_str     0x000bf80f        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+                              0xbd9f1 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                              0xbd410 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                              0xbd157 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                              0xbd3f6 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                              0xbd8dc (size before relaxing)
+ .debug_str     0x000bf80f        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                              0xbdb60 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+                              0xbd22b (size before relaxing)
+ .debug_str     0x000bf80f        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
+                              0xbd01e (size before relaxing)
+ .debug_str     0x000bf80f        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
+                              0xbd470 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+                              0xbda3a (size before relaxing)
+ .debug_str     0x000bf80f        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+                              0xbd3c3 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                              0xbcf53 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj
                                  0x90 (size before relaxing)
- .debug_str     0x000bf5f6        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_str     0x000bf80f        0x0 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+                               0x3ef4 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                              0xbd5b4 (size before relaxing)
+ .debug_str     0x000bf80f        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
                                 0x22e (size before relaxing)
- .debug_str     0x000bf5f6        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_str     0x000bf80f        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
                                 0x28f (size before relaxing)
 
-.debug_frame    0x00000000     0x1b54
+.debug_frame    0x00000000     0x1c98
  .debug_frame   0x00000000       0x58 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_frame   0x00000058      0x954 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .debug_frame   0x000009ac      0x1f4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
@@ -3798,16 +3980,18 @@ LOAD linker stubs
  .debug_frame   0x00000cec      0x250 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_frame   0x00000f3c      0x508 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_frame   0x00001444      0x374 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_frame   0x000017b8       0x90 CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
- .debug_frame   0x00001848       0x34 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
- .debug_frame   0x0000187c       0x34 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
- .debug_frame   0x000018b0       0x74 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
- .debug_frame   0x00001924      0x13c CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_frame   0x00001a60       0x38 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_frame   0x00001a98       0x2c C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
- .debug_frame   0x00001ac4       0x44 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
- .debug_frame   0x00001b08       0x20 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_frame   0x00001b28       0x2c C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_frame   0x000017b8       0x6c CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj
+ .debug_frame   0x00001824       0x34 CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj
+ .debug_frame   0x00001858       0x34 CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj
+ .debug_frame   0x0000188c       0x74 CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj
+ .debug_frame   0x00001900      0x13c CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_frame   0x00001a3c       0x38 CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_frame   0x00001a74       0x88 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
+ .debug_frame   0x00001afc       0xe0 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .debug_frame   0x00001bdc       0x2c C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x00001c08       0x44 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00001c4c       0x20 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x00001c6c       0x2c C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
 .debug_line_str
                 0x00000000       0x74

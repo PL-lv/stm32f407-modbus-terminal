@@ -21,6 +21,8 @@
 #include "dma.h"
 #include "usart.h"
 #include "gpio.h"
+#include "ring_buffer.h"
+#include "bsp_uart.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -45,17 +47,8 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-
-#define RX_BUFFER_SIZE 128U
-
-uint8_t rx_buffer[RX_BUFFER_SIZE];
-
-volatile uint16_t rx_pos = 0; // 记录最近一次回调报告的位置
-
-volatile uint32_t ht_count = 0; // HC事件次数
-volatile uint32_t tc_count = 0; // TC事件次数
-volatile uint32_t idle_count = 0; // IDLE事件次数
-
+// 串口接收暂停标志，1表示暂停，0表示接收，用于软件故障注入，暂停消费者读取数据
+volatile uint8_t test_rx_pause = 0U; 
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -101,16 +94,14 @@ int main(void)
   MX_DMA_Init();
   MX_USART3_UART_Init();
   /* USER CODE BEGIN 2 */
-	if (HAL_UARTEx_ReceiveToIdle_DMA(
-					&huart3,
-					rx_buffer,
-					RX_BUFFER_SIZE) != HAL_OK)
-	{
-			Error_Handler();
-	}
+
+  if (BSP_UART_Start() != HAL_OK)
+  {
+    Error_Handler();
+  }
 
 	uint32_t led_tick = HAL_GetTick();
-
+  uint8_t data;
 
   /* USER CODE END 2 */
 
@@ -122,12 +113,29 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+
+    // UART通信服务维护
+    BSP_UART_Process();
+
 		// LED非阻塞闪烁
-	  if (HAL_GetTick() - led_tick >= 500)
-		{
-				led_tick = HAL_GetTick();
-				HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
-		}
+    if (HAL_GetTick() - led_tick >= 500)
+    {
+        led_tick = HAL_GetTick();
+
+        HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
+    }
+
+    // 串口数据回显
+    if (test_rx_pause == 0U)
+    {
+        if (BSP_UART_Read(&data))
+        {
+            if (BSP_UART_Write(&data, 1, 100) != HAL_OK)
+            {
+                Error_Handler();
+            }
+        }
+    }
 
 	}
   /* USER CODE END 3 */
@@ -176,33 +184,6 @@ void SystemClock_Config(void)
 
 /* USER CODE BEGIN 4 */
 
-void HAL_UARTEx_RxEventCallback(
-    UART_HandleTypeDef *huart,
-    uint16_t Size)
-{
-    if (huart->Instance == USART3)
-    {
-        rx_pos = Size;
-
-        switch (HAL_UARTEx_GetRxEventType(huart)) // 用于获取当前回调的事件类型
-        {
-            case HAL_UART_RXEVENT_HT:
-                ht_count++;
-                break;
-
-            case HAL_UART_RXEVENT_TC:
-                tc_count++;
-                break;
-
-            case HAL_UART_RXEVENT_IDLE:
-                idle_count++;
-                break;
-
-            default:
-                break;
-        }
-    }
-}
 /* USER CODE END 4 */
 
 /**

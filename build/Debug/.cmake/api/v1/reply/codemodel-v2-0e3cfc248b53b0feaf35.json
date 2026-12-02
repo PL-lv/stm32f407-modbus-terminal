@@ -78,14 +78,14 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "F407_LED_TEST::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-F407_LED_TEST-Debug-89b65f772c57eb89b6fa.json",
+					"jsonFile" : "target-F407_LED_TEST-Debug-34105f268ee32f50f19a.json",
 					"name" : "F407_LED_TEST",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 1,
 					"id" : "STM32_Drivers::@768a070a0fe75716b479",
-					"jsonFile" : "target-STM32_Drivers-Debug-38583461cc7337b92b11.json",
+					"jsonFile" : "target-STM32_Drivers-Debug-aa3e5bde425b56a04379.json",
 					"name" : "STM32_Drivers",
 					"projectIndex" : 0
 				}
