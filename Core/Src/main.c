@@ -18,6 +18,7 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "dma.h"
 #include "usart.h"
 #include "gpio.h"
 
@@ -45,8 +46,15 @@
 
 /* USER CODE BEGIN PV */
 
-uint8_t rx_data;
-volatile uint8_t rx_flag = 0;
+#define RX_BUFFER_SIZE 128U
+
+uint8_t rx_buffer[RX_BUFFER_SIZE];
+
+volatile uint16_t rx_pos = 0; // 记录最近一次回调报告的位置
+
+volatile uint32_t ht_count = 0; // HC事件次数
+volatile uint32_t tc_count = 0; // TC事件次数
+volatile uint32_t idle_count = 0; // IDLE事件次数
 
 /* USER CODE END PV */
 
@@ -90,11 +98,16 @@ int main(void)
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
+  MX_DMA_Init();
   MX_USART3_UART_Init();
   /* USER CODE BEGIN 2 */
-  uint8_t tx_data[] = "Hello STM32F407!\r\n";
-//  uint8_t rx_data; // 接收变量
-	HAL_UART_Receive_IT(&huart3, &rx_data, 1);
+	if (HAL_UARTEx_ReceiveToIdle_DMA(
+					&huart3,
+					rx_buffer,
+					RX_BUFFER_SIZE) != HAL_OK)
+	{
+			Error_Handler();
+	}
 
 	uint32_t led_tick = HAL_GetTick();
 
@@ -109,27 +122,14 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-		  // LED 非阻塞闪烁
-		if (HAL_GetTick() - led_tick >= 500)
+		// LED非阻塞闪烁
+	  if (HAL_GetTick() - led_tick >= 500)
 		{
-			led_tick = HAL_GetTick();
-
-			HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
+				led_tick = HAL_GetTick();
+				HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
 		}
 
-		// 处理串口接收到的数据
-		if (rx_flag == 1)
-		{
-			rx_flag = 0;
-
-			HAL_UART_Transmit(&huart3, &rx_data, 1, 100);
-
-			// 重新开启下一次中断接收
-			HAL_UART_Receive_IT(&huart3, &rx_data, 1);
-		}
-		  
-		  
-	  }
+	}
   /* USER CODE END 3 */
 }
 
@@ -176,15 +176,33 @@ void SystemClock_Config(void)
 
 /* USER CODE BEGIN 4 */
 
-// 当 USART3 成功接收完我们指定的一个字节时，HAL 库就会调用这个回调函数。
-void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
+void HAL_UARTEx_RxEventCallback(
+    UART_HandleTypeDef *huart,
+    uint16_t Size)
 {
     if (huart->Instance == USART3)
     {
-        rx_flag = 1;
+        rx_pos = Size;
+
+        switch (HAL_UARTEx_GetRxEventType(huart)) // 用于获取当前回调的事件类型
+        {
+            case HAL_UART_RXEVENT_HT:
+                ht_count++;
+                break;
+
+            case HAL_UART_RXEVENT_TC:
+                tc_count++;
+                break;
+
+            case HAL_UART_RXEVENT_IDLE:
+                idle_count++;
+                break;
+
+            default:
+                break;
+        }
     }
 }
-
 /* USER CODE END 4 */
 
 /**
