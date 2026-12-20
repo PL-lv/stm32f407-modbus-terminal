@@ -9,7 +9,6 @@
 static uint8_t frame_buffer[MODBUS_FRAME_MAX_SIZE];
 
 static uint16_t frame_len = 0;  // 当前已接收的字节数
-static uint32_t last_rx_us = 0; // 最近一次从 Ring Buffer 读取数据的时间
 
 static uint8_t frame_overflow = 0; // 接收缓冲区溢出标志，1表示溢出，0表示正常
     
@@ -72,8 +71,6 @@ void Modbus_RTU_Process(void)
     // 1. 从Ring Buffer中取出所有可读数据
     while (BSP_UART_Read(&data))
     {
-        last_rx_us = BSP_Time_GetUs();
-
         // 当前报文已经溢出，丢弃后续数据
         if (frame_overflow != 0U)
         {
@@ -100,7 +97,9 @@ void Modbus_RTU_Process(void)
     }
 
     // 3. 判断接收超时
-    if (BSP_Time_GetUs() - last_rx_us >= MODBUS_T35_US)
+    uint32_t last_rx_us = BSP_UART_GetLastRxUs();
+    uint32_t now_us = BSP_Time_GetUs();
+    if ((now_us - last_rx_us) >= MODBUS_T35_US)
     {
         // 4. 处理未溢出的报文
         if (frame_overflow == 0U)

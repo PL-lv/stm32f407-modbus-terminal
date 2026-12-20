@@ -3019,8 +3019,6 @@ Discarded input sections
                 0x00000000        0x1 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .bss.test_dma_abort_status
                 0x00000000        0x4 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
- .text.BSP_UART_GetLastRxUs
-                0x00000000       0x14 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .debug_macro   0x00000000      0xaea CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .debug_macro   0x00000000      0x29b CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .debug_macro   0x00000000       0x2e CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
@@ -3723,7 +3721,7 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
                 0x08000000                g_pfnVectors
                 0x08000188                        . = ALIGN (0x4)
 
-.text           0x08000188     0x44dc
+.text           0x08000188     0x44e8
                 0x08000188                        . = ALIGN (0x4)
  *(.text)
  .text          0x08000188       0x30 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
@@ -4095,125 +4093,128 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
                 0x0800401c       0x50 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .text.BSP_UART_ResetRxMonitor
                 0x0800406c       0x20 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+ .text.BSP_UART_GetLastRxUs
+                0x0800408c       0x14 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                0x0800408c                BSP_UART_GetLastRxUs
  .text.RS485_SetTxMode
-                0x0800408c       0x18 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                0x080040a0       0x18 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .text.RS485_SetRxMode
-                0x080040a4       0x18 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
+                0x080040b8       0x18 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .text.Modbus_CRC16
-                0x080040bc       0x78 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_crc.c.obj
-                0x080040bc                Modbus_CRC16
+                0x080040d0       0x78 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_crc.c.obj
+                0x080040d0                Modbus_CRC16
  .text.Modbus_RTU_HandleFrame
-                0x08004134       0xb4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+                0x08004148       0xb4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .text.Modbus_RTU_Process
-                0x080041e8       0xb0 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
-                0x080041e8                Modbus_RTU_Process
+                0x080041fc       0xa8 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+                0x080041fc                Modbus_RTU_Process
  .text.BSP_Time_Start
-                0x08004298       0x24 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
-                0x08004298                BSP_Time_Start
+                0x080042a4       0x24 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
+                0x080042a4                BSP_Time_Start
  .text.BSP_Time_GetUs
-                0x080042bc       0x18 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
-                0x080042bc                BSP_Time_GetUs
+                0x080042c8       0x18 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
+                0x080042c8                BSP_Time_GetUs
  .text.__udivmoddi4
-                0x080042d4      0x320 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x080042d4                __udivmoddi4
- .text.memset   0x080045f4       0x10 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
-                0x080045f4                memset
+                0x080042e0      0x320 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x080042e0                __udivmoddi4
+ .text.memset   0x08004600       0x10 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x08004600                memset
  .text.__libc_init_array
-                0x08004604       0x48 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
-                0x08004604                __libc_init_array
+                0x08004610       0x48 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x08004610                __libc_init_array
  *(.glue_7)
- .glue_7        0x0800464c        0x0 linker stubs
+ .glue_7        0x08004658        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x0800464c        0x0 linker stubs
+ .glue_7t       0x08004658        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x0800464c        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x08004658        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x0800464c        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0800464c                _init
- .init          0x08004650        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x08004658        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08004658                _init
+ .init          0x0800465c        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x08004658        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x08004658                _fini
- .fini          0x0800465c        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x08004664                        . = ALIGN (0x4)
-                0x08004664                        _etext = .
+ .fini          0x08004664        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08004664                _fini
+ .fini          0x08004668        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x08004670                        . = ALIGN (0x4)
+                0x08004670                        _etext = .
 
-.vfp11_veneer   0x08004664        0x0
- .vfp11_veneer  0x08004664        0x0 linker stubs
+.vfp11_veneer   0x08004670        0x0
+ .vfp11_veneer  0x08004670        0x0 linker stubs
 
-.v4_bx          0x08004664        0x0
- .v4_bx         0x08004664        0x0 linker stubs
+.v4_bx          0x08004670        0x0
+ .v4_bx         0x08004670        0x0 linker stubs
 
-.iplt           0x08004664        0x0
- .iplt          0x08004664        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x08004670        0x0
+ .iplt          0x08004670        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x08004664       0x20
-                0x08004664                        . = ALIGN (0x4)
+.rodata         0x08004670       0x20
+                0x08004670                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.AHBPrescTable
-                0x08004664       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
-                0x08004664                AHBPrescTable
+                0x08004670       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                0x08004670                AHBPrescTable
  .rodata.APBPrescTable
-                0x08004674        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
-                0x08004674                APBPrescTable
+                0x08004680        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                0x08004680                APBPrescTable
  .rodata.flagBitshiftOffset.0
-                0x0800467c        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
-                0x08004684                        . = ALIGN (0x4)
+                0x08004688        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08004690                        . = ALIGN (0x4)
 
-.ARM.extab      0x08004684        0x0
-                0x08004684                        . = ALIGN (0x4)
+.ARM.extab      0x08004690        0x0
+                0x08004690                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08004684                        . = ALIGN (0x4)
+                0x08004690                        . = ALIGN (0x4)
 
-.ARM            0x08004684        0x8
-                0x08004684                        . = ALIGN (0x4)
-                0x08004684                        __exidx_start = .
+.ARM            0x08004690        0x8
+                0x08004690                        . = ALIGN (0x4)
+                0x08004690                        __exidx_start = .
  *(.ARM.exidx*)
  .ARM.exidx.text.__udivmoddi4
-                0x08004684        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x0800468c                        __exidx_end = .
-                0x0800468c                        . = ALIGN (0x4)
+                0x08004690        0x8 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x08004698                        __exidx_end = .
+                0x08004698                        . = ALIGN (0x4)
 
-.preinit_array  0x0800468c        0x0
-                0x0800468c                        . = ALIGN (0x4)
-                0x0800468c                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x08004698        0x0
+                0x08004698                        . = ALIGN (0x4)
+                0x08004698                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x0800468c                        PROVIDE (__preinit_array_end = .)
-                0x0800468c                        . = ALIGN (0x4)
+                0x08004698                        PROVIDE (__preinit_array_end = .)
+                0x08004698                        . = ALIGN (0x4)
 
-.init_array     0x0800468c        0x4
-                0x0800468c                        . = ALIGN (0x4)
-                0x0800468c                        PROVIDE (__init_array_start = .)
+.init_array     0x08004698        0x4
+                0x08004698                        . = ALIGN (0x4)
+                0x08004698                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x0800468c        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x08004690                        PROVIDE (__init_array_end = .)
-                0x08004690                        . = ALIGN (0x4)
+ .init_array    0x08004698        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x0800469c                        PROVIDE (__init_array_end = .)
+                0x0800469c                        . = ALIGN (0x4)
 
-.fini_array     0x08004690        0x4
-                0x08004690                        . = ALIGN (0x4)
+.fini_array     0x0800469c        0x4
+                0x0800469c                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08004690        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x0800469c        0x4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08004694                        . = ALIGN (0x4)
-                0x08004694                        _siccmram = LOADADDR (.ccmram)
+                0x080046a0                        . = ALIGN (0x4)
+                0x080046a0                        _siccmram = LOADADDR (.ccmram)
 
-.rel.dyn        0x08004694        0x0
- .rel.iplt      0x08004694        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x080046a0        0x0
+ .rel.iplt      0x080046a0        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.ccmram         0x10000000        0x0 load address 0x08004694
+.ccmram         0x10000000        0x0 load address 0x080046a0
                 0x10000000                        . = ALIGN (0x4)
                 0x10000000                        _sccmram = .
  *(.ccmram)
  *(.ccmram*)
                 0x10000000                        . = ALIGN (0x4)
                 0x10000000                        _eccmram = .
-                0x08004694                        _sidata = LOADADDR (.data)
+                0x080046a0                        _sidata = LOADADDR (.data)
 
-.data           0x20000000        0xc load address 0x08004694
+.data           0x20000000        0xc load address 0x080046a0
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -4235,16 +4236,16 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
                 0x2000000c                        . = ALIGN (0x4)
 
 .tm_clone_table
-                0x2000000c        0x0 load address 0x080046a0
+                0x2000000c        0x0 load address 0x080046ac
  .tm_clone_table
                 0x2000000c        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  .tm_clone_table
                 0x2000000c        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
 
-.igot.plt       0x2000000c        0x0 load address 0x080046a0
+.igot.plt       0x2000000c        0x0 load address 0x080046ac
  .igot.plt      0x2000000c        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.tdata          0x2000000c        0x0 load address 0x080046a0
+.tdata          0x2000000c        0x0 load address 0x080046ac
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x2000000c                        . = ALIGN (0x4)
                 0x2000000c                        _edata = .
@@ -4261,7 +4262,7 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x2000000c        0x0 load address 0x080046a0
+.tbss           0x2000000c        0x0 load address 0x080046ac
                 0x2000000c                        _sbss = .
                 0x2000000c                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -4278,7 +4279,7 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x2000000c      0x508 load address 0x080046a0
+.bss            0x2000000c      0x500 load address 0x080046ac
  *(.bss)
  *(.bss*)
  .bss.completed.1
@@ -4337,47 +4338,44 @@ LOAD C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+s
                 0x200003f0      0x100 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .bss.frame_len
                 0x200004f0        0x2 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
- *fill*         0x200004f2        0x2 
- .bss.last_rx_us
-                0x200004f4        0x4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .bss.frame_overflow
-                0x200004f8        0x1 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
- *fill*         0x200004f9        0x3 
+                0x200004f2        0x1 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+ *fill*         0x200004f3        0x1 
  .bss.crc_ok_count
-                0x200004fc        0x4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+                0x200004f4        0x4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .bss.crc_error_count
-                0x20000500        0x4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+                0x200004f8        0x4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .bss.length_error_count
-                0x20000504        0x4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+                0x200004fc        0x4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .bss.overflow_count
-                0x20000508        0x4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+                0x20000500        0x4 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .bss.last_frame_len
-                0x2000050c        0x2 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+                0x20000504        0x2 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .bss.received_crc
-                0x2000050e        0x2 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+                0x20000506        0x2 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .bss.calculated_crc
-                0x20000510        0x2 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+                0x20000508        0x2 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  *(COMMON)
-                0x20000514                        . = ALIGN (0x4)
- *fill*         0x20000512        0x2 
-                0x20000514                        _ebss = .
-                0x20000514                        __bss_end__ = _ebss
+                0x2000050c                        . = ALIGN (0x4)
+ *fill*         0x2000050a        0x2 
+                0x2000050c                        _ebss = .
+                0x2000050c                        __bss_end__ = _ebss
                 [!provide]                        PROVIDE (__bss_end = .)
                 [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
                 [!provide]                        PROVIDE (__bss_start = __tbss_start)
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x20000514      0x604 load address 0x080046a0
-                0x20000518                        . = ALIGN (0x8)
- *fill*         0x20000514        0x4 
+                0x2000050c      0x604 load address 0x080046ac
+                0x20000510                        . = ALIGN (0x8)
+ *fill*         0x2000050c        0x4 
                 [!provide]                        PROVIDE (end = .)
-                0x20000518                        PROVIDE (_end = .)
-                0x20000718                        . = (. + _Min_Heap_Size)
- *fill*         0x20000518      0x200 
-                0x20000b18                        . = (. + _Min_Stack_Size)
- *fill*         0x20000718      0x400 
-                0x20000b18                        . = ALIGN (0x8)
+                0x20000510                        PROVIDE (_end = .)
+                0x20000710                        . = (. + _Min_Heap_Size)
+ *fill*         0x20000510      0x200 
+                0x20000b10                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000710      0x400 
+                0x20000b10                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a:*(*)
@@ -4499,7 +4497,7 @@ LOAD linker stubs
  .comment       0x00000043        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
                                  0x44 (size before relaxing)
 
-.debug_info     0x00000000     0xe7eb
+.debug_info     0x00000000     0xe800
  .debug_info    0x00000000      0x512 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_info    0x00000512     0x299d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .debug_info    0x00002eaf     0x14db cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
@@ -4520,12 +4518,12 @@ LOAD linker stubs
  .debug_info    0x0000cef6      0x1b7 CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
  .debug_info    0x0000d0ad      0xb20 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .debug_info    0x0000dbcd      0x121 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_crc.c.obj
- .debug_info    0x0000dcee      0x26b CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
- .debug_info    0x0000df59      0x69d CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
- .debug_info    0x0000e5f6       0xe5 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_info    0x0000e6db      0x110 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_info    0x0000dcee      0x280 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+ .debug_info    0x0000df6e      0x69d CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
+ .debug_info    0x0000e60b       0xe5 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_info    0x0000e6f0      0x110 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
-.debug_abbrev   0x00000000     0x281f
+.debug_abbrev   0x00000000     0x2820
  .debug_abbrev  0x00000000      0x11a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_abbrev  0x0000011a      0x278 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .debug_abbrev  0x00000392      0x283 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
@@ -4546,10 +4544,10 @@ LOAD linker stubs
  .debug_abbrev  0x0000200f       0xdc CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
  .debug_abbrev  0x000020eb      0x292 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .debug_abbrev  0x0000237d       0xa5 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_crc.c.obj
- .debug_abbrev  0x00002422       0xf8 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
- .debug_abbrev  0x0000251a      0x192 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
- .debug_abbrev  0x000026ac       0xa4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_abbrev  0x00002750       0xcf C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_abbrev  0x00002422       0xf9 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+ .debug_abbrev  0x0000251b      0x192 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
+ .debug_abbrev  0x000026ad       0xa4 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_abbrev  0x00002751       0xcf C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
 .debug_aranges  0x00000000      0xdd0
  .debug_aranges
@@ -4716,7 +4714,7 @@ LOAD linker stubs
  .debug_macro   0x00020d62      0x202 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
  .debug_macro   0x00020f64      0x1f1 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
 
-.debug_line     0x00000000    0x12005
+.debug_line     0x00000000    0x11ff4
  .debug_line    0x00000000      0x808 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_line    0x00000808     0x380c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
  .debug_line    0x00004014     0x19bf cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
@@ -4737,10 +4735,10 @@ LOAD linker stubs
  .debug_line    0x0000faee      0x3da CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj
  .debug_line    0x0000fec8      0xa5e CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj
  .debug_line    0x00010926      0x379 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_crc.c.obj
- .debug_line    0x00010c9f      0x8aa CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
- .debug_line    0x00011549      0x7bc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
- .debug_line    0x00011d05      0x18f C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_line    0x00011e94      0x171 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_line    0x00010c9f      0x899 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
+ .debug_line    0x00011538      0x7bc CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
+ .debug_line    0x00011cf4      0x18f C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_line    0x00011e83      0x171 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
 
 .debug_str      0x00000000    0xc829d
  .debug_str     0x00000000    0xc829d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
@@ -4784,7 +4782,7 @@ LOAD linker stubs
  .debug_str     0x000c829d        0x0 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_crc.c.obj
                                0x3e97 (size before relaxing)
  .debug_str     0x000c829d        0x0 CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj
-                              0xc40e7 (size before relaxing)
+                              0xc4103 (size before relaxing)
  .debug_str     0x000c829d        0x0 CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj
                               0xc452d (size before relaxing)
  .debug_str     0x000c829d        0x0 C:/Users/32663/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
