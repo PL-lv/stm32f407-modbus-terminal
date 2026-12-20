@@ -1,2 +1,3 @@
-D:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus/modbus_rtu.c:26:13:Modbus_RTU_HandleFrame	8	static
-D:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus/modbus_rtu.c:67:6:Modbus_RTU_Process	24	static
+D:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus/modbus_rtu.c:31:13:Modbus_RTU_HandleFrame	8	static
+D:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus/modbus_rtu.c:72:16:Modbus_RTU_CheckSync	24	static
+D:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus/modbus_rtu.c:120:6:Modbus_RTU_Process	24	static

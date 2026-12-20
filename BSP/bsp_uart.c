@@ -28,6 +28,11 @@ static volatile uint32_t rx_total = 0;
 static volatile uint32_t read_total = 0;
 static volatile uint32_t rx_drop_count = 0;
 
+// 接收事件类型数量统计
+static volatile uint32_t rx_ht_count = 0;
+static volatile uint32_t rx_tc_count = 0;
+static volatile uint32_t rx_idle_count = 0;
+
 // UART错误统计
 static volatile uint32_t uart_error_count = 0;
 static volatile uint32_t uart_last_error = 0;
@@ -150,6 +155,26 @@ void HAL_UARTEx_RxEventCallback(
     }
 
     (void)Size;
+
+    HAL_UART_RxEventTypeTypeDef event = HAL_UARTEx_GetRxEventType(huart); // 获取接收事件类型
+
+    switch (event)
+    {
+        case HAL_UART_RXEVENT_HT:
+            rx_ht_count++;
+            break;
+
+        case HAL_UART_RXEVENT_TC:
+            rx_tc_count++;
+            break;
+
+        case HAL_UART_RXEVENT_IDLE:
+            rx_idle_count++;
+            break;
+
+        default:
+            break;
+    }
 
     pos = RX_BUFFER_SIZE -
           __HAL_DMA_GET_COUNTER(huart->hdmarx); // BUFFER_SIZE - NDTR
@@ -340,4 +365,14 @@ static void RS485_SetRxMode(void)
         RS485_EN_Pin,
         GPIO_PIN_RESET
     );
+}
+// 获取UART错误计数
+uint32_t BSP_UART_GetErrorCount(void)
+{
+    return uart_error_count;
+}
+// 检查UART是否正在恢复中
+uint8_t BSP_UART_IsRecovering(void)
+{
+    return recovery_pending;
 }

@@ -20,4 +20,8 @@ void BSP_UART_Process(void);
 
 uint32_t BSP_UART_GetLastRxUs(void);
 
+// 开放异常状态接口
+uint32_t BSP_UART_GetErrorCount(void);
+uint8_t BSP_UART_IsRecovering(void);
+
 #endif
