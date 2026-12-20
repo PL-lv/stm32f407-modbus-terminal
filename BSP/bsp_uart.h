@@ -18,4 +18,6 @@ HAL_StatusTypeDef BSP_UART_Write(
 // 串口故障恢复处理函数，需在主循环中调用
 void BSP_UART_Process(void);
 
+uint32_t BSP_UART_GetLastRxUs(void);
+
 #endif

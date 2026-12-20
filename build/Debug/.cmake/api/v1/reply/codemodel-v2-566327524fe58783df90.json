@@ -7,7 +7,7 @@
 				{
 					"directoryIndex" : 1,
 					"id" : "stm32cubemx::@768a070a0fe75716b479",
-					"jsonFile" : "target-stm32cubemx-Debug-daecbd3bc577ac099894.json",
+					"jsonFile" : "target-stm32cubemx-Debug-326e3a2213b55137614b.json",
 					"name" : "stm32cubemx",
 					"projectIndex" : 0
 				}
@@ -78,14 +78,14 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "F407_LED_TEST::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-F407_LED_TEST-Debug-34105f268ee32f50f19a.json",
+					"jsonFile" : "target-F407_LED_TEST-Debug-1b3aa1d03ec8a2edeebf.json",
 					"name" : "F407_LED_TEST",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 1,
 					"id" : "STM32_Drivers::@768a070a0fe75716b479",
-					"jsonFile" : "target-STM32_Drivers-Debug-aa3e5bde425b56a04379.json",
+					"jsonFile" : "target-STM32_Drivers-Debug-241e43ec00edb1106b5d.json",
 					"name" : "STM32_Drivers",
 					"projectIndex" : 0
 				}

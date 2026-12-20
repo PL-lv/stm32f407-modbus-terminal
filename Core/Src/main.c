@@ -19,14 +19,17 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "dma.h"
+#include "tim.h"
 #include "usart.h"
 #include "gpio.h"
-#include "ring_buffer.h"
-#include "bsp_uart.h"
+
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "modbus_crc.h"
+#include "modbus_rtu.h"
+#include "bsp_uart.h"
+#include "bsp_time.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -47,8 +50,7 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-// 串口接收暂停标志，1表示暂停，0表示接收，用于软件故障注入，暂停消费者读取数据
-volatile uint8_t test_rx_pause = 0U; 
+
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -93,15 +95,18 @@ int main(void)
   MX_GPIO_Init();
   MX_DMA_Init();
   MX_USART3_UART_Init();
+  MX_TIM2_Init();
   /* USER CODE BEGIN 2 */
+
+  BSP_Time_Start();
 
   if (BSP_UART_Start() != HAL_OK)
   {
     Error_Handler();
   }
 
-	uint32_t led_tick = HAL_GetTick();
-  uint8_t data;
+	// uint32_t led_tick = HAL_GetTick();
+  uint32_t led_tick_us = BSP_Time_GetUs();
 
   /* USER CODE END 2 */
 
@@ -117,24 +122,20 @@ int main(void)
     // UART通信服务维护
     BSP_UART_Process();
 
+    // Modbus协议处理
+    Modbus_RTU_Process();
+
+    uint32_t now_us = BSP_Time_GetUs();
+
 		// LED非阻塞闪烁
-    if (HAL_GetTick() - led_tick >= 500)
+    if (now_us - led_tick_us >= 500000U)
     {
-        led_tick = HAL_GetTick();
+        led_tick_us = now_us;
 
-        HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
-    }
-
-    // 串口数据回显
-    if (test_rx_pause == 0U)
-    {
-        if (BSP_UART_Read(&data))
-        {
-            if (BSP_UART_Write(&data, 1, 100) != HAL_OK)
-            {
-                Error_Handler();
-            }
-        }
+        HAL_GPIO_TogglePin(
+            LED_GPIO_Port,
+            LED_Pin
+        );
     }
 
 	}

@@ -1,9 +1,16 @@
 #include "bsp_uart.h"
 #include "usart.h"
 #include "ring_buffer.h"
+#include "bsp_time.h"
 
 #define RX_BUFFER_SIZE   128U
 #define RING_BUFFER_SIZE 512U
+
+// 私有函数前置声明
+static void BSP_UART_ObserveRx(void);
+static void BSP_UART_ResetRxMonitor(void);
+static void RS485_SetTxMode(void);
+static void RS485_SetRxMode(void);
 
 // DMA接收缓冲区
 static uint8_t rx_buffer[RX_BUFFER_SIZE];
@@ -40,7 +47,14 @@ static volatile uint32_t recovery_discard_count = 0; // 恢复时主动丢弃的
 static volatile uint8_t recovery_pending = 0;
 
 static volatile uint8_t test_force_ore = 0;
-static volatile uint32_t test_dma_abort_status = 0;
+static volatile uint32_t test_dma_abort_status = 0; // DMA中止状态，0表示未中止，1表示中止成功，2表示中止失败
+
+// 接收活动监测
+static volatile uint16_t last_dma_ndtr = RX_BUFFER_SIZE; // 上一次观察到的 NDTR
+
+static volatile uint32_t last_rx_activity_us = 0; // 最近一次观察到接收活动的时间
+
+static volatile uint32_t rx_activity_count = 0; // 检测到 NDTR 变化的次数
 
 HAL_StatusTypeDef BSP_UART_Start(void)
 {
@@ -57,11 +71,15 @@ HAL_StatusTypeDef BSP_UART_Start(void)
         return HAL_ERROR;
     }
 
+    RS485_SetRxMode(); // 设置为接收模式，默认为接受模式，因为 STM32 为从站，默认接收电脑端的数据
+
+    BSP_UART_ResetRxMonitor(); 
+    
     return HAL_UARTEx_ReceiveToIdle_DMA(
         &huart3,
         rx_buffer,
         RX_BUFFER_SIZE
-    );
+    ); 
 }
 
 uint8_t BSP_UART_Read(uint8_t *data)
@@ -90,15 +108,29 @@ uint8_t BSP_UART_Read(uint8_t *data)
 HAL_StatusTypeDef BSP_UART_Write(
     uint8_t *data,
     uint16_t len,
-    uint32_t timeout
-)
+    uint32_t timeout)
 {
     if (data == NULL || len == 0U)
     {
-        return HAL_ERROR;
+        return HAL_ERROR; // 参数错误
     }
 
-    return HAL_UART_Transmit(&huart3, data, len, timeout);
+    // 切换为发送模式
+    RS485_SetTxMode();
+
+    // 阻塞发送数据，只要返回 HAL_OK，就表示发送成功
+    HAL_StatusTypeDef status =
+        HAL_UART_Transmit(
+            &huart3,
+            data,
+            len,
+            timeout
+        );
+
+    // 释放总线，恢复接收模式
+    RS485_SetRxMode();
+
+    return status;
 }
 
 // 发现 Circular DMA 新接收到的数据，并按照接收顺序，将这些数据转移至软件环形缓冲区。
@@ -187,13 +219,18 @@ void HAL_UART_ErrorCallback(UART_HandleTypeDef *huart)
 // 主循环中调用此函数，执行UART恢复操作
 void BSP_UART_Process(void)
 {
-    // 仅用于故障注入实验
-    if (test_force_ore == 1U && recovery_pending == 0U) 
-    {
-        test_force_ore = 0U;
+    // // 仅用于故障注入实验
+    // if (test_force_ore == 1U && recovery_pending == 0U) 
+    // {
+    //     test_force_ore = 0U;
 
-        // 仅停止DMA Stream，不关闭USART接收
-        test_dma_abort_status = HAL_DMA_Abort(huart3.hdmarx);
+    //     // 仅停止DMA Stream，不关闭USART接收
+    //     test_dma_abort_status = HAL_DMA_Abort(huart3.hdmarx);
+    // }
+
+    if (recovery_pending == 0U)
+    {
+        BSP_UART_ObserveRx();
     }
 
     static uint32_t last_retry_tick = 0;
@@ -237,6 +274,9 @@ void BSP_UART_Process(void)
         recovery_fail_count++;
         return;
     }
+    
+    // 重置接收活动监测状态
+    BSP_UART_ResetRxMonitor();
 
     // 先清除旧恢复请求
     recovery_pending = 0U;
@@ -256,4 +296,48 @@ void BSP_UART_Process(void)
         // 保留恢复请求，下次继续尝试
         recovery_pending = 1U;
     }
+}
+// 观察DMA接收活动，更新last_rx_activity_us和rx_activity_count
+static void BSP_UART_ObserveRx(void)
+{
+    uint16_t current_ndtr = __HAL_DMA_GET_COUNTER(huart3.hdmarx);
+
+    if (current_ndtr != last_dma_ndtr)
+    {
+        last_dma_ndtr = current_ndtr;
+
+        last_rx_activity_us = BSP_Time_GetUs();
+
+        rx_activity_count++;
+    }  
+}
+// 重置接收活动监测状态
+static void BSP_UART_ResetRxMonitor(void)
+{
+    last_dma_ndtr = RX_BUFFER_SIZE;
+
+    last_rx_activity_us = BSP_Time_GetUs();
+}
+// 获取最近一次接收活动的时间（单位：微秒）
+uint32_t BSP_UART_GetLastRxUs(void)
+{
+    return last_rx_activity_us;
+}
+// 发送模式
+static void RS485_SetTxMode(void)
+{
+    HAL_GPIO_WritePin(
+        RS485_EN_GPIO_Port,
+        RS485_EN_Pin,
+        GPIO_PIN_SET
+    );
+}
+// 接收模式
+static void RS485_SetRxMode(void)
+{
+    HAL_GPIO_WritePin(
+        RS485_EN_GPIO_Port,
+        RS485_EN_Pin,
+        GPIO_PIN_RESET
+    );
 }

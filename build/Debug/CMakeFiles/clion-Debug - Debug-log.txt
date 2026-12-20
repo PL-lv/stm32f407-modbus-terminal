@@ -1,0 +1,5 @@
+"D:\CLion\CLion 2025.3.2\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug --preset Debug -S D:\GithubHouse\stm32f407-modbus-terminal -B D:\GithubHouse\stm32f407-modbus-terminal\build\Debug
+Build type: Debug
+-- Configuring done (0.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/GithubHouse/stm32f407-modbus-terminal/build/Debug

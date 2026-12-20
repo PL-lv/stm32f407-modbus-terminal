@@ -1,6 +1,11 @@
-D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:45:19:BSP_UART_Start	8	static
-D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:67:9:BSP_UART_Read	16	static
-D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:90:19:BSP_UART_Write	24	static
-D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:105:6:HAL_UARTEx_RxEventCallback	24	static
-D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:144:6:HAL_UART_ErrorCallback	24	static
-D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:188:6:BSP_UART_Process	16	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:59:19:BSP_UART_Start	8	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:85:9:BSP_UART_Read	16	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:108:19:BSP_UART_Write	32	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:137:6:HAL_UARTEx_RxEventCallback	24	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:176:6:HAL_UART_ErrorCallback	24	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:220:6:BSP_UART_Process	16	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:301:13:BSP_UART_ObserveRx	16	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:315:13:BSP_UART_ResetRxMonitor	8	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:322:10:BSP_UART_GetLastRxUs	4	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:327:13:RS485_SetTxMode	8	static
+D:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_uart.c:336:13:RS485_SetRxMode	8	static

@@ -53,8 +53,8 @@ build CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj: C_COMPILER__F407_LED_TES
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Core\Src\main.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -63,8 +63,8 @@ build CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj: C_COMPILER__F407_LED_TES
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Core\Src\gpio.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -73,8 +73,18 @@ build CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj: C_COMPILER__F407_LED_TEST
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Core\Src\dma.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
+  OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Core\Src
+  TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
+
+build CMakeFiles/F407_LED_TEST.dir/Core/Src/tim.c.obj: C_COMPILER__F407_LED_TEST_unscanned_Debug D$:/GithubHouse/stm32f407-modbus-terminal/Core/Src/tim.c || cmake_object_order_depends_target_F407_LED_TEST
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Core\Src\tim.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -83,8 +93,8 @@ build CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj: C_COMPILER__F407_LED_TE
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Core\Src\usart.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -93,8 +103,8 @@ build CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj: C_COMPILER__F407
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Core\Src\stm32f4xx_it.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -103,8 +113,8 @@ build CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj: C_COMPILER_
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Core\Src\stm32f4xx_hal_msp.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -113,8 +123,8 @@ build CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj: C_COMPILER__F407_LED_T
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Core\Src\sysmem.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -123,8 +133,8 @@ build CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj: C_COMPILER__F407_LED
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Core\Src\syscalls.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Core\Src
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -134,7 +144,7 @@ build CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj: ASM_COMPILER__F407
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\startup_stm32f407xx.s.obj.d
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -x assembler-with-cpp -MMD -MP -g
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -143,8 +153,8 @@ build CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj: C_CO
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Components\RingBuffer\ring_buffer.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Components\RingBuffer
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -153,8 +163,38 @@ build CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj: C_COMPILER__F407_LED_TEST
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\F407_LED_TEST.dir\BSP\bsp_uart.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
+  OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\BSP
+  TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
+
+build CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_crc.c.obj: C_COMPILER__F407_LED_TEST_unscanned_Debug D$:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus/modbus_crc.c || cmake_object_order_depends_target_F407_LED_TEST
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Protocol\Modbus\modbus_crc.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
+  OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Protocol\Modbus
+  TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
+
+build CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj: C_COMPILER__F407_LED_TEST_unscanned_Debug D$:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus/modbus_rtu.c || cmake_object_order_depends_target_F407_LED_TEST
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles\F407_LED_TEST.dir\Protocol\Modbus\modbus_rtu.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
+  OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\Protocol\Modbus
+  TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
+
+build CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj: C_COMPILER__F407_LED_TEST_unscanned_Debug D$:/GithubHouse/stm32f407-modbus-terminal/BSP/bsp_time.c || cmake_object_order_depends_target_F407_LED_TEST
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles\F407_LED_TEST.dir\BSP\bsp_time.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/Components/RingBuffer -ID:/GithubHouse/stm32f407-modbus-terminal/BSP -ID:/GithubHouse/stm32f407-modbus-terminal/Protocol/Modbus -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\F407_LED_TEST.dir
   OBJECT_FILE_DIR = CMakeFiles\F407_LED_TEST.dir\BSP
   TARGET_SUPPORT_DIR = CMakeFiles\F407_LED_TEST.dir
@@ -167,7 +207,7 @@ build CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj: C_COMPILER__F407_LED_TEST
 #############################################
 # Link the executable F407_LED_TEST.elf
 
-build F407_LED_TEST.elf: C_EXECUTABLE_LINKER__F407_LED_TEST_Debug cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj || cmake/stm32cubemx/STM32_Drivers
+build F407_LED_TEST.elf: C_EXECUTABLE_LINKER__F407_LED_TEST_Debug cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/main.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/gpio.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/dma.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/tim.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/usart.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_it.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/stm32f4xx_hal_msp.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/sysmem.c.obj CMakeFiles/F407_LED_TEST.dir/Core/Src/syscalls.c.obj CMakeFiles/F407_LED_TEST.dir/startup_stm32f407xx.s.obj CMakeFiles/F407_LED_TEST.dir/Components/RingBuffer/ring_buffer.c.obj CMakeFiles/F407_LED_TEST.dir/BSP/bsp_uart.c.obj CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_crc.c.obj CMakeFiles/F407_LED_TEST.dir/Protocol/Modbus/modbus_rtu.c.obj CMakeFiles/F407_LED_TEST.dir/BSP/bsp_time.c.obj || cmake/stm32cubemx/STM32_Drivers
   CONFIG = Debug
   FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3
   LINK_FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -T "D:/GithubHouse/stm32f407-modbus-terminal/STM32F407xx_FLASH.ld" --specs=nano.specs -Wl,-Map=F407_LED_TEST.map -Wl,--gc-sections -z noexecstack -Wl,--print-memory-usage
@@ -221,7 +261,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Core\Src\system_stm32f4xx.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Core\Src
@@ -231,7 +271,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_tim.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -241,17 +281,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_tim_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
-  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
-  OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
-  OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
-  TARGET_SUPPORT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
-
-build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj: C_COMPILER__STM32_Drivers_unscanned_Debug D$:/GithubHouse/stm32f407-modbus-terminal/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c || cmake_object_order_depends_target_STM32_Drivers
-  CONFIG = Debug
-  DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
-  DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_uart.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -261,7 +291,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_rcc.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -271,7 +301,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_rcc_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -281,7 +311,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_flash.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -291,7 +321,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_flash_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -301,7 +331,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_flash_ramfunc.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -311,7 +341,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_gpio.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -321,7 +351,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_dma_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -331,7 +361,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_dma.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -341,7 +371,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_pwr.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -351,7 +381,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_pwr_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -361,7 +391,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_cortex.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -371,7 +401,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -381,7 +411,17 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
   DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_exti.c.obj.d
-  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
+  OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
+  OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
+  TARGET_SUPPORT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
+
+build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj: C_COMPILER__STM32_Drivers_unscanned_Debug D$:/GithubHouse/stm32f407-modbus-terminal/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c || cmake_object_order_depends_target_STM32_Drivers
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F407xx -DUSE_HAL_DRIVER
+  DEP_FILE = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_uart.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -fdiagnostics-color=always
   INCLUDES = -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Core/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/GithubHouse/stm32f407-modbus-terminal/cmake/stm32cubemx/../../Drivers/CMSIS/Include
   OBJECT_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir
   OBJECT_FILE_DIR = cmake\stm32cubemx\CMakeFiles\STM32_Drivers.dir\__\__\Drivers\STM32F4xx_HAL_Driver\Src
@@ -392,7 +432,7 @@ build cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL
 #############################################
 # Object library STM32_Drivers
 
-build cmake/stm32cubemx/STM32_Drivers: phony cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj
+build cmake/stm32cubemx/STM32_Drivers: phony cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
 
 
 #############################################
